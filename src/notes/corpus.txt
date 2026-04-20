@@ -1,0 +1,40 @@
+Al ver git.
+Almak vermek gitmek.
+Alır verir gider.
+Alınan verildi.
+Verilen alındı.
+Gitmeden al.
+Almadan git.
+Vermeden git.
+Gitmeli almalı vermeli.
+Alınan verilen gidilen.
+Alındı verildi gidildi.
+Git al ver.
+Almak almadan gitmek.
+Vermek vermeden gitmek.
+Gider alır verir.
+Gitmek gitmeden almak.
+Gitmek gitmeden vermek.
+Almalı vermeden gitmeli.
+Vermeli almadan gitmeli.
+Verildi alındı gidildi.
+Al alma git.
+Ver al git.
+Gidilen alınan verilen.
+Alır almadan gider.
+Verir vermeden gider.
+Al gitmeden ver.
+Ver gitmeden al.
+Alınan gidilen verilen.
+Gidildi alındı.
+Gidildi verildi.
+Almak gitmeli.
+Vermek gitmeli.
+Almalı gitmek.
+Vermeli gitmek.
+Almadan vermeden gitmeli.
+Gitmeden almadan vermeli.
+Gitmeden vermeden almalı.
+Alır gider.
+Verir gider.
+Almadan vermek vermeden almak.
