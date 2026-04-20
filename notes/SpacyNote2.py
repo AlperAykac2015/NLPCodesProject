@@ -22,7 +22,7 @@ from spacy.symbols import ORTH
 
 import csv
 
-with open('../02-Tokenization/turkish-abbreviations.csv') as f:
+with open('../02-Tokenization/turkish_abbreviations.csv') as f:
     abbreviations = [reader[0] for reader in csv.reader(f)]
 
 print(f'Abbreviations_size: {len(abbreviations)}')
@@ -41,6 +41,7 @@ for abbr in abbreviations:
 #         nlp.tokenizer.rules.pop(abbr + ".", None)  # varsa eski kuralı sil
 
 doc = nlp(text)
+
 
 for i, sent in enumerate(doc.sents):
     print(f"{i}. \"{sent}\"")
