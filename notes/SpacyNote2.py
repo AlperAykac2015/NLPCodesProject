@@ -22,6 +22,7 @@ from spacy.symbols import ORTH
 
 import csv
 
+#/Users/alperaykac/__LocalRepo/PycharmProjects/NLPCodesProject/02-Tokenization/turkish_abbreviations.csv
 with open('../02-Tokenization/turkish_abbreviations.csv') as f:
     abbreviations = [reader[0] for reader in csv.reader(f)]
 
