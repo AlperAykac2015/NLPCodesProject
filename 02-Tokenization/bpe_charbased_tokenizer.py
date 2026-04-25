@@ -81,7 +81,7 @@ class BPETokenizer:
 
         step = 0
         while current_vocab_size < self.vocab_size:
-            print(current_vocab_size)
+            # print(current_vocab_size)
             pair_freqs = self._get_pair_freqs()
             if not pair_freqs:
                 break
@@ -220,6 +220,11 @@ text = "ürün yükselen fiyatlı"
 result = tokenizer.encode(text)
 print(result)
 print(tokenizer.decode(result))
+print(f'vocab: {tokenizer.vocab}')
+print(f'merge_rules: {tokenizer.merge_rules}')
+print(f'splits: {tokenizer.splits}')
+print(f'word_freqs: {tokenizer.word_freqs}')
+
 
 """
 print("\n--- İlk 10 Birleştirme Kuralı ---")
